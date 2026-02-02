@@ -1,0 +1,14 @@
+C:\Código\Num_prim\Num_prim\bin\Debug\net8.0\Num_prim.exe
+C:\Código\Num_prim\Num_prim\bin\Debug\net8.0\Num_prim.deps.json
+C:\Código\Num_prim\Num_prim\bin\Debug\net8.0\Num_prim.runtimeconfig.json
+C:\Código\Num_prim\Num_prim\bin\Debug\net8.0\Num_prim.dll
+C:\Código\Num_prim\Num_prim\bin\Debug\net8.0\Num_prim.pdb
+C:\Código\Num_prim\Num_prim\obj\Debug\net8.0\Num_prim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Código\Num_prim\Num_prim\obj\Debug\net8.0\Num_prim.AssemblyInfoInputs.cache
+C:\Código\Num_prim\Num_prim\obj\Debug\net8.0\Num_prim.AssemblyInfo.cs
+C:\Código\Num_prim\Num_prim\obj\Debug\net8.0\Num_prim.csproj.CoreCompileInputs.cache
+C:\Código\Num_prim\Num_prim\obj\Debug\net8.0\Num_prim.dll
+C:\Código\Num_prim\Num_prim\obj\Debug\net8.0\refint\Num_prim.dll
+C:\Código\Num_prim\Num_prim\obj\Debug\net8.0\Num_prim.pdb
+C:\Código\Num_prim\Num_prim\obj\Debug\net8.0\Num_prim.genruntimeconfig.cache
+C:\Código\Num_prim\Num_prim\obj\Debug\net8.0\ref\Num_prim.dll
